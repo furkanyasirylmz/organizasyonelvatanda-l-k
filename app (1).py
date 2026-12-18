@@ -16,6 +16,14 @@ st.set_page_config(
 # Modern kurumsal tema
 st.markdown(
     """
+    /* Likert seçeneklerinin yazı rengini koyulaştır */
+div[data-testid="stRadio"] label,
+div[data-testid="stRadio"] label p,
+div[data-testid="stRadio"] label span {
+    color: #26364A !important;
+    opacity: 1 !important;
+    font-weight: 500 !important;
+}
     <style>
     :root {
         --navy: #172B4D;
