@@ -13,16 +13,10 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
+
 # Modern kurumsal tema
 st.markdown(
     """
-div[data-testid="stRadio"] label,
-div[data-testid="stRadio"] label p,
-div[data-testid="stRadio"] label span {
-    color: #26364A !important;
-    opacity: 1 !important;
-    font-weight: 500 !important;
-}
     <style>
     :root {
         --navy: #172B4D;
@@ -34,17 +28,29 @@ div[data-testid="stRadio"] label span {
         --muted: #68778B;
         --line: #E3E9E5;
     }
+
     html, body, [class*="css"] {
         font-family: Arial, Helvetica, sans-serif;
         color: var(--ink);
     }
+
     .stApp {
         background:
           radial-gradient(circle at 92% 3%, rgba(126,156,139,.13), transparent 25rem),
           linear-gradient(180deg, #F8FAF8 0%, #F4F7F5 100%);
     }
-    .block-container { max-width: 1080px; padding-top: 2.2rem; padding-bottom: 4rem; }
-    h1, h2, h3 { font-family: Arial, Helvetica, sans-serif !important; color: var(--navy) !important; }
+
+    .block-container {
+        max-width: 1080px;
+        padding-top: 2.2rem;
+        padding-bottom: 4rem;
+    }
+
+    h1, h2, h3 {
+        font-family: Arial, Helvetica, sans-serif !important;
+        color: var(--navy) !important;
+    }
+
     .hero {
         background: linear-gradient(120deg, #172B4D 0%, #294B67 72%, #456B68 100%);
         border-radius: 22px;
@@ -55,14 +61,37 @@ div[data-testid="stRadio"] label span {
         position: relative;
         overflow: hidden;
     }
+
     .hero:after {
         content: "◈";
-        position: absolute; right: 2rem; top: -2.5rem;
-        font-size: 11rem; color: rgba(255,255,255,.055);
+        position: absolute;
+        right: 2rem;
+        top: -2.5rem;
+        font-size: 11rem;
+        color: rgba(255,255,255,.055);
     }
-    .hero h1 { color: white !important; font-size: clamp(1.7rem, 3vw, 2.5rem); margin: 0 0 .35rem 0; }
-    .hero p { color: rgba(255,255,255,.78); margin: 0; font-size: .98rem; }
-    .eyebrow { color: #C8D9D0; text-transform: uppercase; letter-spacing: .16em; font-size: .72rem; font-weight: 700; margin-bottom: .7rem; }
+
+    .hero h1 {
+        color: white !important;
+        font-size: clamp(1.7rem, 3vw, 2.5rem);
+        margin: 0 0 .35rem 0;
+    }
+
+    .hero p {
+        color: rgba(255,255,255,.78);
+        margin: 0;
+        font-size: .98rem;
+    }
+
+    .eyebrow {
+        color: #C8D9D0;
+        text-transform: uppercase;
+        letter-spacing: .16em;
+        font-size: .72rem;
+        font-weight: 700;
+        margin-bottom: .7rem;
+    }
+
     .panel {
         background: rgba(255,255,255,.88);
         border: 1px solid var(--line);
@@ -71,6 +100,7 @@ div[data-testid="stRadio"] label span {
         margin: .85rem 0;
         box-shadow: 0 5px 18px rgba(25,45,65,.035);
     }
+
     .notice {
         background: #EEF4F0;
         border-left: 4px solid #7E9C8B;
@@ -79,41 +109,120 @@ div[data-testid="stRadio"] label span {
         color: #344B42;
         margin: 1rem 0 1.3rem 0;
     }
+
     .question-number {
-        color: #7E9C8B; font-size: .75rem; font-weight: 800;
-        letter-spacing: .12em; text-transform: uppercase;
+        color: #7E9C8B;
+        font-size: .75rem;
+        font-weight: 800;
+        letter-spacing: .12em;
+        text-transform: uppercase;
     }
-    .question-text { font-size: 1.02rem; font-weight: 600; color: #253247; margin: .25rem 0 .6rem 0; }
+
+    .question-text {
+        font-size: 1.02rem;
+        font-weight: 600;
+        color: #253247;
+        margin: .25rem 0 .6rem 0;
+    }
+
     .dimension-card {
-        background: white; border: 1px solid var(--line); border-radius: 16px;
-        padding: 1.15rem 1.25rem; height: 100%;
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 1.15rem 1.25rem;
+        height: 100%;
         box-shadow: 0 5px 18px rgba(25,45,65,.035);
     }
-    .score { font-family: Arial, Helvetica, sans-serif; font-size: 2rem; font-weight: 800; color: #203B59; }
-    .score-label { color: #708093; font-size: .82rem; }
+
+    .score {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 2rem;
+        font-weight: 800;
+        color: #203B59;
+    }
+
+    .score-label {
+        color: #708093;
+        font-size: .82rem;
+    }
+
     .tag {
-        display: inline-block; background: #EAF1EC; color: #426252;
-        border-radius: 20px; padding: .25rem .65rem; font-size: .75rem; font-weight: 700;
+        display: inline-block;
+        background: #EAF1EC;
+        color: #426252;
+        border-radius: 20px;
+        padding: .25rem .65rem;
+        font-size: .75rem;
+        font-weight: 700;
     }
-    .small-muted { color: #718094; font-size: .88rem; }
+
+    .small-muted {
+        color: #718094;
+        font-size: .88rem;
+    }
+
     div.stButton > button {
-        background: #203B59; color: white; border: 0; border-radius: 10px;
-        padding: .65rem 1.25rem; font-weight: 700; min-height: 2.8rem;
+        background: #203B59;
+        color: white;
+        border: 0;
+        border-radius: 10px;
+        padding: .65rem 1.25rem;
+        font-weight: 700;
+        min-height: 2.8rem;
     }
-    div.stButton > button:hover { background: #365C70; color: white; border: 0; }
-    div[data-testid="stRadio"] > label { font-weight: 600; }
-    div[data-testid="stRadio"] div[role="radiogroup"] {
-        gap: .5rem; flex-wrap: wrap;
+
+    div.stButton > button:hover {
+        background: #365C70;
+        color: white;
+        border: 0;
     }
-    div[data-testid="stRadio"] div[role="radiogroup"] label {
-        background: #F5F8F6; border: 1px solid #E0E8E2;
-        border-radius: 9px; padding: .35rem .7rem; margin: 0;
+
+    /* Likert alanı */
+    div[data-testid="stRadio"] {
+        color: #172B4D !important;
     }
-    div[data-testid="stRadio"] div[role="radiogroup"] label:has(input:checked) {
-        background: #E7F0EA; border-color: #7E9C8B;
+
+    div[data-testid="stRadio"] [role="radiogroup"] {
+        gap: .5rem;
+        flex-wrap: wrap;
     }
-    [data-testid="stProgressBar"] > div > div { background: #7E9C8B; }
-    footer { visibility: hidden; }
+
+    div[data-testid="stRadio"] [role="radiogroup"] label {
+        background: #F5F8F6 !important;
+        border: 1px solid #D5E0D9 !important;
+        border-radius: 9px !important;
+        padding: .45rem .75rem !important;
+        margin: 0 !important;
+        opacity: 1 !important;
+    }
+
+    div[data-testid="stRadio"] [role="radiogroup"] label p,
+    div[data-testid="stRadio"] [role="radiogroup"] label span,
+    div[data-testid="stRadio"] [role="radiogroup"] label div {
+        color: #172B4D !important;
+        -webkit-text-fill-color: #172B4D !important;
+        opacity: 1 !important;
+        font-weight: 600 !important;
+    }
+
+    div[data-testid="stRadio"] [role="radiogroup"] label:has(input:checked) {
+        background: #DCEAE1 !important;
+        border: 2px solid #668B79 !important;
+    }
+
+    div[data-testid="stRadio"] [role="radiogroup"] label:has(input:checked) p,
+    div[data-testid="stRadio"] [role="radiogroup"] label:has(input:checked) span {
+        color: #172B4D !important;
+        -webkit-text-fill-color: #172B4D !important;
+    }
+
+    [data-testid="stProgressBar"] > div > div {
+        background: #7E9C8B;
+    }
+
+    footer {
+        visibility: hidden;
+    }
     </style>
     """,
     unsafe_allow_html=True,
