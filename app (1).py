@@ -16,7 +16,6 @@ st.set_page_config(
 # Modern kurumsal tema
 st.markdown(
     """
-    /* Likert seçeneklerinin yazı rengini koyulaştır */
 div[data-testid="stRadio"] label,
 div[data-testid="stRadio"] label p,
 div[data-testid="stRadio"] label span {
