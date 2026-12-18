@@ -215,9 +215,9 @@ QUESTIONS = [
 OPTIONS = {
     "1 — Hiçbir zaman": 1,
     "2 — Çok nadir": 2,
-    "3 — Ara sıra": 3,
-    "4 — Bazen": 4,
-    "5 — Çoğu zaman": 5,
+    "3 — Nadiren": 3,
+    "4 — Ara sıra": 4,
+    "5 — Sıklıkla": 5,
     "6 — Her zaman": 6,
 }
 
