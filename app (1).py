@@ -191,7 +191,7 @@ DIMENSIONS = {
 }
 
 QUESTIONS = [
-    "Günlük izin alan bir çalışanın günkü işlerini ben yaparım.",
+    "Günlük izin alan bir çalışanın o günkü işlerini ben yaparım.",
     "Aşırı iş yükü ile uğraşan bir şirket çalışanına yardım ederim.",
     "Yeni işe başlayan birisinin işi öğrenmesine yardımcı olurum.",
     "İşle ilgili problemlerde elimde bulunan malzemeleri diğerleri ile paylaşmaktan kaçınmam.",
